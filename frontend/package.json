@@ -56,8 +56,14 @@
   "engines": {
     "node": ">=24.11.0"
   },
+  "dependenciesMeta": {
+    "fsevents": {
+      "built": false
+    }
+  },
   "packageManager": "yarn@4.18.1",
   "resolutions": {
-    "undici": "8.12.2"
+    "undici": "8.12.2",
+    "tar@npm:^7.5.4": "8.1.3"
   }
 }
