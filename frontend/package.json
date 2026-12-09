@@ -46,7 +46,7 @@
     "csstype": "^3.2.4",
     "msw": "^3.0.7",
     "oxlint": "^1.95.0",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "react-syntax-highlighter": "^16.1.2",
     "typescript": "~7.0.2",
     "vite": "^8.3.8",
