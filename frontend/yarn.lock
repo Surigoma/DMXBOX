@@ -1166,7 +1166,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/router-devtools-core@npm:1.168.4, @tanstack/router-devtools-core@npm:^1.168.4":
+"@tanstack/router-devtools-core@npm:1.168.4":
   version: 1.168.4
   resolution: "@tanstack/router-devtools-core@npm:1.168.4"
   peerDependencies:
@@ -1176,6 +1176,19 @@ __metadata:
     csstype:
       optional: true
   checksum: 10c0/82425782e5b5019dc465ee09d3778a299a6ee23c9921bdf514ddbf2366e77f2a9e6b0c929396551c8a9caf126b7baaed9cc8b44214046da99e1ab549f3d41a9a
+  languageName: node
+  linkType: hard
+
+"@tanstack/router-devtools-core@npm:^1.168.5":
+  version: 1.168.5
+  resolution: "@tanstack/router-devtools-core@npm:1.168.5"
+  peerDependencies:
+    "@tanstack/router-core": ^1.172.0
+    csstype: ^3.0.10
+  peerDependenciesMeta:
+    csstype:
+      optional: true
+  checksum: 10c0/85850f860aebba6d056e63f4f1bd780e3baeffa52ff32d262e6131fcaecca9e7ad42bf2e404323d15b6c76ed2b1b349d8d9c0c547ec04c71ef7cd792752daf97
   languageName: node
   linkType: hard
 
@@ -2070,7 +2083,7 @@ __metadata:
     "@tanstack/react-router": "npm:^1.170.46"
     "@tanstack/react-router-devtools": "npm:^1.167.4"
     "@tanstack/router-core": "npm:^1.172.0"
-    "@tanstack/router-devtools-core": "npm:^1.168.4"
+    "@tanstack/router-devtools-core": "npm:^1.168.5"
     "@tanstack/router-plugin": "npm:^1.169.0"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/react": "npm:^16.3.3"
