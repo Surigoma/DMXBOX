@@ -32,7 +32,7 @@
   "devDependencies": {
     "@tanstack/react-router-devtools": "^1.167.4",
     "@tanstack/router-devtools-core": "^1.168.5",
-    "@tanstack/router-plugin": "^1.169.0",
+    "@tanstack/router-plugin": "^1.170.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.11",
