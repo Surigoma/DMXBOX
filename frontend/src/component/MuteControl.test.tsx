@@ -121,22 +121,16 @@ describe("MuteControl", async () => {
             await user.click(
                 getByRole("button", { name: "Mute", exact: true }),
             );
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual([
-                "isMute",
-            ]);
-            await expect(postData.params["isMute"]).toBe("true");
+            // A click resolves before the request reaches the mock server, so wait for it.
+            await expect.poll(() => postData.params).toStrictEqual({ isMute: "true" });
         });
         it("Fade Out", async () => {
             const { getByRole } = await CreateTestComponent();
             await user.click(
                 getByRole("button", { name: "Unmute", exact: true }),
             );
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual([
-                "isMute",
-            ]);
-            await expect(postData.params["isMute"]).toBe("false");
+            // A click resolves before the request reaches the mock server, so wait for it.
+            await expect.poll(() => postData.params).toStrictEqual({ isMute: "false" });
         });
     });
 });

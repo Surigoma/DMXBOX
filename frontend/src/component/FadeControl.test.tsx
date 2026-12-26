@@ -57,6 +57,10 @@ describe("FadeControl", async () => {
             />,
         );
     }
+    // A click resolves before the request reaches the mock server, so wait for it.
+    function expectFadeRequest(params: postInterface["params"]) {
+        return expect.poll(() => postData.params).toStrictEqual(params);
+    }
     it("Shown", async () => {
         const { getByTestId } = await CreateTestComponent({
             name: "test",
@@ -88,9 +92,9 @@ describe("FadeControl", async () => {
                 expect(status.bottom).toBeLessThanOrEqual(button.element().getBoundingClientRect().top);
                 expect(title.right).toBeLessThanOrEqual(getByTestId("FadeControl").element().getBoundingClientRect().right);
                 await user.click(button);
-                expect(postData.params["isIn"]).toBe("true");
+                await expectFadeRequest({ isIn: "true" });
                 await user.click(getByRole("button", { name: "Fade Out" }));
-                expect(postData.params["isIn"]).toBe("false");
+                await expectFadeRequest({ isIn: "false" });
                 await getByTestId("FadeControl").screenshot();
             } finally {
                 await page.viewport(800, 600);
@@ -169,42 +173,22 @@ describe("FadeControl", async () => {
         it("Fade In", async () => {
             const { getByRole } = await CreateTestComponent();
             await user.click(getByRole("button", { name: "Fade In" }));
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual(["isIn"]);
-            await expect(postData.params["isIn"]).toBe("true");
+            await expectFadeRequest({ isIn: "true" });
         });
         it("Fade Out", async () => {
             const { getByRole } = await CreateTestComponent();
             await user.click(getByRole("button", { name: "Fade Out" }));
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual(["isIn"]);
-            await expect(postData.params["isIn"]).toBe("false");
+            await expectFadeRequest({ isIn: "false" });
         });
         it("Cut In", async () => {
             const { getByRole } = await CreateTestComponent(undefined, true);
             await user.click(getByRole("button", { name: "Cut In" }));
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual([
-                "isIn",
-                "interval",
-                "duration",
-            ]);
-            await expect(postData.params["isIn"]).toBe("true");
-            await expect(postData.params["duration"]).toBe("0");
-            await expect(postData.params["interval"]).toBe("0");
+            await expectFadeRequest({ isIn: "true", interval: "0", duration: "0" });
         });
         it("Cut Out", async () => {
             const { getByRole } = await CreateTestComponent(undefined, true);
             await user.click(getByRole("button", { name: "Cut Out" }));
-            console.log(postData);
-            await expect(Object.keys(postData.params)).toStrictEqual([
-                "isIn",
-                "interval",
-                "duration",
-            ]);
-            await expect(postData.params["isIn"]).toBe("false");
-            await expect(postData.params["duration"]).toBe("0");
-            await expect(postData.params["interval"]).toBe("0");
+            await expectFadeRequest({ isIn: "false", interval: "0", duration: "0" });
         });
     });
 });
