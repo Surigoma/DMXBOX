@@ -64,6 +64,6 @@
   "packageManager": "yarn@4.18.1",
   "resolutions": {
     "undici": "8.12.2",
-    "tar@npm:^7.5.4": "8.1.9"
+    "tar@npm:^7.5.4": "8.2.2"
   }
 }
