@@ -1105,6 +1105,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tanstack/history@npm:1.162.6":
+  version: 1.162.6
+  resolution: "@tanstack/history@npm:1.162.6"
+  checksum: 10c0/10d64c1a7868897a6f9da6b0f84d039380d428a69e69fee8661e6a34edeb7d335b26d1bbdf4913ec5d1f3b75285df9594f81d8cf4684c9109bf0334fd8ec8fc8
+  languageName: node
+  linkType: hard
+
 "@tanstack/react-router-devtools@npm:^1.167.5":
   version: 1.167.5
   resolution: "@tanstack/react-router-devtools@npm:1.167.5"
@@ -1162,6 +1169,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tanstack/router-core@npm:1.173.1":
+  version: 1.173.1
+  resolution: "@tanstack/router-core@npm:1.173.1"
+  dependencies:
+    "@tanstack/history": "npm:1.162.6"
+    cookie-es: "npm:^3.0.0"
+    isbot: "npm:^5.1.22"
+    seroval: "npm:^1.8.3"
+    seroval-plugins: "npm:^1.8.0"
+  checksum: 10c0/3900c14030aca49f476d49fafc132ce21c027bacdec3cca2ee27f5e8c2a93b5bcb590f7478f290f74c29937a848ccf0cdd56cf48f7c972299bb6dc8ab1df5284
+  languageName: node
+  linkType: hard
+
 "@tanstack/router-devtools-core@npm:1.168.5, @tanstack/router-devtools-core@npm:^1.168.5":
   version: 1.168.5
   resolution: "@tanstack/router-devtools-core@npm:1.168.5"
@@ -1175,38 +1195,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/router-generator@npm:1.169.1":
-  version: 1.169.1
-  resolution: "@tanstack/router-generator@npm:1.169.1"
+"@tanstack/router-generator@npm:1.169.3":
+  version: 1.169.3
+  resolution: "@tanstack/router-generator@npm:1.169.3"
   dependencies:
     "@babel/types": "npm:^7.29.8"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/router-utils": "npm:1.163.0"
-    "@tanstack/virtual-file-routes": "npm:1.162.0"
+    "@tanstack/router-core": "npm:1.173.1"
+    "@tanstack/router-utils": "npm:1.163.1"
+    "@tanstack/virtual-file-routes": "npm:1.162.1"
     jiti: "npm:^2.7.0"
     magic-string: "npm:^0.30.21"
     prettier: "npm:^3.9.6"
     zod: "npm:^4.5.4"
-  checksum: 10c0/ab86edbe90ed03dcac636ed15ad4dfec79d9443186aca342efde2a4a60c88710146d4c81f8e71eaa888d5f2327490620868fab80f7f55ec9d0db9e934b18088b
+  checksum: 10c0/117d144e29cc01a85cec81623e8cb9676a86aac29543a4e4634de99b135a71e48770e334c459aad1f058b4c333bbfad9b58161f65e464b7bb41309aa0f06ec8a
   languageName: node
   linkType: hard
 
-"@tanstack/router-plugin@npm:^1.170.1":
-  version: 1.170.1
-  resolution: "@tanstack/router-plugin@npm:1.170.1"
+"@tanstack/router-plugin@npm:^1.170.3":
+  version: 1.170.3
+  resolution: "@tanstack/router-plugin@npm:1.170.3"
   dependencies:
     "@babel/core": "npm:^7.29.7"
     "@babel/template": "npm:^7.29.7"
     "@babel/types": "npm:^7.29.8"
-    "@tanstack/router-core": "npm:1.172.0"
-    "@tanstack/router-generator": "npm:1.169.1"
-    "@tanstack/router-utils": "npm:1.163.0"
+    "@tanstack/router-core": "npm:1.173.1"
+    "@tanstack/router-generator": "npm:1.169.3"
+    "@tanstack/router-utils": "npm:1.163.1"
     chokidar: "npm:^5.0.0"
     unplugin: "npm:^3.5.0"
     zod: "npm:^4.5.4"
   peerDependencies:
     "@rsbuild/core": ">=1.0.2 || ^2.0.0"
-    "@tanstack/react-router": ^1.171.0
+    "@tanstack/react-router": ^1.172.1
     vite: ">=6.0.0"
     vite-plugin-solid: ^2.11.10 || ^3.0.0-0
     webpack: ">=5.92.0"
@@ -1221,13 +1241,13 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/d06a73966e34e09cde225c61e9168fc7c62c35a2da2fa7cfa8218647f07eed298545186d1c2381ed251b091409d9591f9e0915262ac9543ea930d7a2566e4418
+  checksum: 10c0/c3ea7b16752c73f3b5a354fd2e88dab79a882024d9358701d10401574857434980d030d6a62ab85f602423fe8ed8d519d9dfe728cca5364a3efa02bfaa217ecc
   languageName: node
   linkType: hard
 
-"@tanstack/router-utils@npm:1.163.0":
-  version: 1.163.0
-  resolution: "@tanstack/router-utils@npm:1.163.0"
+"@tanstack/router-utils@npm:1.163.1":
+  version: 1.163.1
+  resolution: "@tanstack/router-utils@npm:1.163.1"
   dependencies:
     "@babel/generator": "npm:^7.29.8"
     "@babel/parser": "npm:^7.29.8"
@@ -1237,7 +1257,7 @@ __metadata:
     diff: "npm:^9.0.0"
     pathe: "npm:^2.0.3"
     tinyglobby: "npm:^0.2.17"
-  checksum: 10c0/a77be96e9aed6ed1df8eb6210c1bd9562c10ac4abac813230415b07beeea3e46c065cd8c2c764ca5b9c4054ba290a25ef8e7c8bca0ceb12f0e07aede09a1e351
+  checksum: 10c0/af6dfa8b45cb52e5fa9226b8a1274eef43df170daada86d90aa443a0880dd26e39660eedff5752632f4aba396b21d3e780f24ed225b174f71f0f66971999846f
   languageName: node
   linkType: hard
 
@@ -1248,10 +1268,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/virtual-file-routes@npm:1.162.0":
-  version: 1.162.0
-  resolution: "@tanstack/virtual-file-routes@npm:1.162.0"
-  checksum: 10c0/4c7f36e792b71935553e9e7dfa536e072417f5794074a20f79feef63d9745590b15e248162182a070de9033fa4193c18b98cc4c5d5c04e3df9db15a4ba2aae2e
+"@tanstack/virtual-file-routes@npm:1.162.1":
+  version: 1.162.1
+  resolution: "@tanstack/virtual-file-routes@npm:1.162.1"
+  checksum: 10c0/57198ac46ef35132da76511a1fdfe06b64932196dd6b6d56d05cb3b3e6e6f99260dcbb4326b5e758bd400c0d8d1bcab38689d0d1a49cbd2c4b3dbfe0f332e854
   languageName: node
   linkType: hard
 
@@ -2074,7 +2094,7 @@ __metadata:
     "@tanstack/react-router-devtools": "npm:^1.167.5"
     "@tanstack/router-core": "npm:^1.172.0"
     "@tanstack/router-devtools-core": "npm:^1.168.5"
-    "@tanstack/router-plugin": "npm:^1.170.1"
+    "@tanstack/router-plugin": "npm:^1.170.3"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/react": "npm:^16.3.3"
     "@types/node": "npm:^26.6.12"
@@ -3363,10 +3383,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"seroval-plugins@npm:^1.8.0":
+  version: 1.9.4
+  resolution: "seroval-plugins@npm:1.9.4"
+  peerDependencies:
+    seroval: ^1.8.0
+  checksum: 10c0/3beb33506eb73289d145221d3bf999f01ed25ec451c8b6b35e8b5055532bfb12f94c6355cd261ad1610fe4b85b59d8ae171aaa4e11bbcd97407d560194b2fd63
+  languageName: node
+  linkType: hard
+
 "seroval@npm:^1.6.7":
   version: 1.7.3
   resolution: "seroval@npm:1.7.3"
   checksum: 10c0/4927f4c3296e3503fe029afae1d79d516fbf1bbef786dfc92d37844fe79bfe4b0c143352a61e0571fd918ad9e49ea2461b2069e7d452d5a71ae40abef383948e
+  languageName: node
+  linkType: hard
+
+"seroval@npm:^1.8.3":
+  version: 1.9.12
+  resolution: "seroval@npm:1.9.12"
+  checksum: 10c0/84ad88e1f48934fec14fcf4337435e470c86f893695b3dbbf3047d7c834bba20c575ce8942c7a2c952256a256fbfd4d27caff4c6f99f4f19454f83cb19f64a54
   languageName: node
   linkType: hard
 
